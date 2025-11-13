@@ -8,9 +8,10 @@ export default function RootLayout() {
         headerShown: false,
       }}
     >
-      <Stack.Screen name="(home)" options={{ statusBarStyle: "dark" }} />
       <Stack.Screen name="index" />
       <Stack.Screen name="detail" />
+      <Stack.Screen name="order" />
+      <Stack.Screen name="(home)" options={{ statusBarStyle: "dark" }} />
     </Stack>
   );
 }

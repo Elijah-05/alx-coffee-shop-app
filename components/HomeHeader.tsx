@@ -26,7 +26,7 @@ export default function HomeHeader({
         <View className="relative flex-1 flex bg-[#2A2A2A] overflow-hidden rounded-2xl px-4 py-2">
           <View className="absolute left-4 bottom-1/2 -mb-px">
             <Image
-              source={require("../../assets/icons/search.png")}
+              source={require("@/assets/icons/search.png")}
               className="size-6 z-10 object-contain"
             />
           </View>
@@ -39,7 +39,7 @@ export default function HomeHeader({
         <TouchableOpacity className="bg-primary rounded-2xl size-[52px] flex items-center justify-center">
           <View>
             <Image
-              source={require("../../assets/icons/menu.png")}
+              source={require("@/assets/icons/menu.png")}
               className="size-7"
             />
           </View>
@@ -51,7 +51,7 @@ export default function HomeHeader({
           <Text className="text-sm font-semibold text-white">Promo</Text>
         </View>
         <ImageBackground
-          source={require("../../assets/images/promo-1.png")}
+          source={require("@/assets/images/promo-1.png")}
           className="w-full h-full"
           resizeMode="cover"
         />

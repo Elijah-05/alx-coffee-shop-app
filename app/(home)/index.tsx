@@ -1,8 +1,8 @@
+import CoffeeCard from "@/components/CoffeeCard";
+import HomeHeader from "@/components/HomeHeader";
 import React, { useState } from "react";
 import { ScrollView, Text, TouchableOpacity, View } from "react-native";
 import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
-import CoffeeCard from "../components/CoffeeCard";
-import HomeHeader from "../components/HomeHeader";
 
 const sampleData = [
   {
